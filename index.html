@@ -489,7 +489,7 @@ function dataCard(ex){
   var h='';
   h+='<div class="card"><h2><span class="ic">1</span>الدالة</h2>';
   ex.stmt.forEach(function(s){h+=D(s);});
-  h+='<div>مجال التعريف: '+M('$D='+ex.df+'$')+' ، ومنحناه '+M('$'+ex.cname+'$')+'</div>';
+  h+='<div>مجموعة التعريف: '+M('$D='+ex.df+'$')+' ، ومنحناه '+M('$'+ex.cname+'$')+'</div>';
   h+='</div>';
   h+='<div class="card"><h2><span class="ic">2</span>جدول التغيرات</h2><div class="tabbox">'+ex.tab+'</div>';
   var gv=ex.card.given||[];if(gv.length) h+='<div class="sym"><b>معطيات من التمرين:</b> '+gv.map(function(g){return M('$'+g+'$');}).join(' ، ')+'</div>';
